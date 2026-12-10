@@ -7,4 +7,5 @@
   additions in `LeanLaw/`, so an upstream update stays a plain copy.
 - `Kernel.lean` (the library root that imports the thirteen files) is ours.
 
-Check: `cd Logic/Kernel && sha256sum -c ../KERNEL.sha256`
+Check: `cd Logic/Kernel && sha256sum -c ../KERNEL.sha256` (hashes of the upstream bytes, LF line endings; `.gitattributes`
+keeps them LF on every platform). Each file's `git hash-object` equals its blob at the upstream commit.

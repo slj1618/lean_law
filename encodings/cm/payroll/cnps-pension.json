@@ -1,0 +1,19 @@
+{
+  "id": "cnps-pension",
+  "title": "CNPS old-age, invalidity and death pension: employee contribution and ceiling",
+  "cite": "Décret n° 2016/072 du 15 février 2016 arts. 3, 4",
+  "kind": "params",
+  "params_doc": {"employee_rate_pct": "percent of contributory pay", "ceiling_per_month": "F CFA a month"},
+  "readings": {
+    "fr": {
+      "source": "cnps-recueil", "pages": [271],
+      "quotes": ["4,2 % à la charge du travailleur",
+                 "sont assis sur un plafond des rémunérations de sept cent cinquante mille (750.000) francs par mois"],
+      "params": {"employee_rate_pct": "4.2", "ceiling_per_month": 750000},
+      "also": "cnps-decret-2016-072 pp. 1-2 (scan of a certified copy; OCR text)"
+    },
+    "en": null
+  },
+  "en_missing": "No English text of the decree in the pinned sources: the CNPS collection reproduces it in French only. Art. 13 orders publication in the Journal officiel in French and English.",
+  "notes": ["Art. 12 repeals Décret n° 90/198, the source of the 2,8 % / 300 000 figures still used by the DGI's note (note-irpp)."]
+}

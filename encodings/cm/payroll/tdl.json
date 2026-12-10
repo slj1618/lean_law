@@ -1,0 +1,32 @@
+{
+  "id": "tdl",
+  "title": "Taxe de développement local: public and private sector employees",
+  "cite": "CGI art. C 86 a",
+  "kind": "bands",
+  "unit": "F CFA a year, by basic monthly salary",
+  "readings": {
+    "fr": {
+      "source": "cgi-2026-fr", "pages": [272, 273],
+      "quotes": ["salaire de base mensuel compris entre 62 000 et 75 000 FCFA : 3 000 FCFA/an",
+                 "salaire de base mensuel compris entre 150 001 FCFA et 200 000 FCFA : 15 000 FCFA/an"],
+      "bands": [{"from": 62000, "to": 75000, "amount": 3000}, {"from": 75001, "to": 100000, "amount": 6000},
+                {"from": 100001, "to": 125000, "amount": 9000}, {"from": 125001, "to": 150000, "amount": 12000},
+                {"from": 150001, "to": 200000, "amount": 15000}, {"from": 200001, "to": 250000, "amount": 18000},
+                {"from": 250001, "to": 300000, "amount": 24000}, {"from": 300001, "to": 500000, "amount": 27000},
+                {"above": 500000, "amount": 30000}]
+    },
+    "en": {
+      "source": "cgi-2026-en", "pages": [237, 238],
+      "quotes": ["basic monthly salary ranging between 62000 and 75000 CFAF: 3000CFAF/ year",
+                 "basic salary ranging between 150001 and 200000CFAF: 15000 CFAF/year"],
+      "bands": [{"from": 62000, "to": 75000, "amount": 3000}, {"from": 75001, "to": 100000, "amount": 6000},
+                {"from": 100001, "to": 125000, "amount": 9000}, {"from": 125001, "to": 150000, "amount": 12000},
+                {"from": 150001, "to": 200000, "amount": 15000}, {"from": 200001, "to": 250000, "amount": 18000},
+                {"from": 250001, "to": 300000, "amount": 24000}, {"from": 300001, "to": 500000, "amount": 27000},
+                {"above": 500000, "amount": 30000}]
+    }
+  },
+  "notes": ["The base is the basic monthly salary, not gross pay; the payroll model takes basic = gross (stated assumption).",
+            "Salaries under 62 000 are outside every band (no TDL).",
+            "EN drops « monthly » in the 150 001 - 200 000 band."]
+}

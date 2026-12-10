@@ -1,0 +1,28 @@
+{
+  "id": "cfc",
+  "title": "Crédit Foncier: employee contribution",
+  "cite": "Loi n° 77-10 du 13 juillet 1977 arts. 4, 6, as amended by Loi n° 90/050 du 19 décembre 1990",
+  "kind": "params",
+  "params_doc": {"employee_rate_pct": "percent of the base", "base_rounded_down_to": "the base is rounded down to a multiple of this many F CFA"},
+  "readings": {
+    "fr": {
+      "source": "cgi-2026-fr", "pages": [296, 324],
+      "quotes": ["par le montant brut des sommes retenues pour le calcul de la taxe proportionnelle",
+                 "est fixé à 1 % pour les salariés et à 1,5 % pour les employeurs",
+                 "La base de prélèvement est arrondie au millier de F CFA inférieur"],
+      "params": {"employee_rate_pct": "1", "base_rounded_down_to": 1000},
+      "in_words": {"base_rounded_down_to": "arrondie au millier de F CFA inférieur"}
+    },
+    "en": {
+      "source": "cgi-2026-en", "pages": [254, 255],
+      "quotes": ["on the gross amount which serves as the basis for calculating the proportional tax",
+                 "shall be fixed at 1% for wage-earners, and at 1,5% for employers",
+                 "shall be rounded to the nearest thousand francs below"],
+      "params": {"employee_rate_pct": "1", "base_rounded_down_to": 1000},
+      "in_words": {"base_rounded_down_to": "rounded to the nearest thousand francs below"}
+    }
+  },
+  "notes": ["Open reference in both editions: the employee base is defined by « la taxe proportionnelle » / « the proportional tax », a tax that no longer exists. Encoded as the gross salary, the reading used in practice and by the DGI schedule.",
+            "FR prints Loi 77-10 unconsolidated (pdf p. 296, art. 6 still « 2,5 % pour les employeurs ») and the amending Loi 90/050 separately (p. 324); EN consolidates (Section 6 « New Law No 90-50 »). The employee rate is 1 % throughout.",
+            "The DGI schedule applies 1 % to the unrounded gross (tools/bareme_check.py), not to the base rounded down to the thousand."]
+}

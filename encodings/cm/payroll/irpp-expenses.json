@@ -1,0 +1,22 @@
+{
+  "id": "irpp-expenses",
+  "title": "IRPP: flat-rate professional expenses and their cap",
+  "cite": "CGI art. 34",
+  "kind": "params",
+  "params_doc": {"rate_pct": "percent of the gross amount paid", "cap_per_year": "F CFA a year"},
+  "readings": {
+    "fr": {
+      "source": "cgi-2026-fr", "pages": [60],
+      "quotes": ["les frais professionnels calculés forfaitairement au taux de 30 %",
+                 "est plafonné à FCFA quatre millions huit cent mille (4 800 000) par an"],
+      "params": {"rate_pct": "30", "cap_per_year": 4800000}
+    },
+    "en": {
+      "source": "cgi-2026-en", "pages": [45],
+      "quotes": ["the business expenses calculated at a fixed rate of 30%",
+                 "is capped at FCFA four million eight hundred thousand (4,800,000) per year"],
+      "params": {"rate_pct": "30", "cap_per_year": 4800000}
+    }
+  },
+  "notes": ["FR refers to « paragraphe premier ci-dessus » although its paragraphs are not numbered; EN numbers them (1), (2)."]
+}

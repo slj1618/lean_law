@@ -1,0 +1,19 @@
+{
+  "id": "cac",
+  "title": "Centimes additionnels communaux on IRPP",
+  "cite": "CGI art. 71",
+  "kind": "params",
+  "params_doc": {"rate_pct": "percent of the IRPP"},
+  "readings": {
+    "fr": {
+      "source": "cgi-2026-fr", "pages": [70],
+      "quotes": ["sont majorés de 10 % au titre des centimes additionnels communaux"],
+      "params": {"rate_pct": "10"}
+    },
+    "en": {
+      "source": "cgi-2026-en", "pages": [53],
+      "quotes": ["shall be increased by 10% representing additional council taxes"],
+      "params": {"rate_pct": "10"}
+    }
+  }
+}

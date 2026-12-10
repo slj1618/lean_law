@@ -1,0 +1,19 @@
+{
+  "id": "irpp-abatement",
+  "title": "IRPP: flat abatement on wages",
+  "cite": "CGI art. 29",
+  "kind": "params",
+  "params_doc": {"abatement_per_year": "F CFA a year, deducted from net wage income"},
+  "readings": {
+    "fr": {
+      "source": "cgi-2026-fr", "pages": [59],
+      "quotes": ["après abattement d'un montant forfaitaire de 500 000 F CFA en ce qui concerne les traitements et salaires"],
+      "params": {"abatement_per_year": 500000}
+    },
+    "en": {
+      "source": "cgi-2026-en", "pages": [44],
+      "quotes": ["after an abatement of a fixed amount of CFAF 500 000 concerning wages and salaries"],
+      "params": {"abatement_per_year": 500000}
+    }
+  }
+}

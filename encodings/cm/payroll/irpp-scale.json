@@ -1,0 +1,27 @@
+{
+  "id": "irpp-scale",
+  "title": "IRPP: progressive scale on annual net wage income",
+  "cite": "CGI art. 69 (1)",
+  "kind": "brackets",
+  "unit": "marginal rate, percent of annual taxable income in F CFA",
+  "readings": {
+    "fr": {
+      "source": "cgi-2026-fr", "pages": [70],
+      "quotes": ["l'Impôt sur le Revenu des Personnes Physiques applicable aux salariés est calculé par application du barème ci-après"],
+      "brackets": [{"from": 0, "to": 2000000, "rate_pct": "10"},
+                   {"from": 2000001, "to": 3000000, "rate_pct": "15"},
+                   {"from": 3000001, "to": 5000000, "rate_pct": "25"},
+                   {"above": 5000000, "rate_pct": "35"}]
+    },
+    "en": {
+      "source": "cgi-2026-en", "pages": [53],
+      "quotes": ["personal income tax applied to salaries shall be calculated by applying the following scale on net wages, salaries, pensions and annuities"],
+      "brackets": [{"from": 0, "to": 2000000, "rate_pct": "10"},
+                   {"from": 2000001, "to": 3000000, "rate_pct": "15"},
+                   {"from": 3000001, "to": 5000000, "rate_pct": "25"},
+                   {"above": 5000000, "rate_pct": "35"}]
+    }
+  },
+  "notes": ["The two-column layout of the French edition extracts the scale after art. 71 in reading order; the numbers are on pdf p. 70 either way.",
+            "EN prints the amounts as « 2, 000,000 »."]
+}

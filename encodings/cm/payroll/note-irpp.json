@@ -1,0 +1,40 @@
+{
+  "id": "note-irpp",
+  "title": "DGI explanatory note on the IRPP scale: monthly withholding formula",
+  "cite": "« Note explicative sur l'utilisation du barème de l'IRPP », annex to the CGI 2026",
+  "kind": "note",
+  "params_doc": {"exempt_up_to": "no tax up to this gross monthly salary (Sbm / GMS)",
+                 "expenses_pct": "« Sbm * 70 % »: the share kept after 30 % expenses",
+                 "cnps_pct": "« Sbm * 2,8 % »", "cnps_cap": "the 2,8 % applies to the salary capped at this amount",
+                 "abatement_per_month": "« - 41,667 »", "bands": "rate and fixed base of each band"},
+  "readings": {
+    "fr": {
+      "source": "cgi-2026-fr", "pages": [904, 905],
+      "quotes": ["la déduction des cotisations sociales s'obtient par application du taux de 2,8 % sur le salaire mensuel brut plafonné à 300 000 F CFA",
+                 "(Sbm * 70 % - Sbm * 2,8 % - 41,667) * 10 %",
+                 "16 693 + (Sbm - 310 000) * 70 % * 15 %",
+                 "29 188 + (Sbm - 429 000) * 70 % * 25 %",
+                 "70 830 + (Sbm - 667 000) * 70 % * 35 %"],
+      "params": {"exempt_up_to": 62000, "expenses_pct": "70", "cnps_pct": "2.8", "cnps_cap": 300000, "abatement_per_month": 41667,
+                 "bands": [{"to": 310000, "rate_pct": "10"},
+                           {"from": 310001, "to": 429000, "rate_pct": "15", "base": 16693},
+                           {"from": 429001, "to": 667000, "rate_pct": "25", "base": 29188},
+                           {"from": 667001, "rate_pct": "35", "base": 70830}]}
+    },
+    "en": {
+      "source": "cgi-2026-en", "pages": [617, 618],
+      "quotes": ["the deduction for social security contributions is calculated by applying a rate of 2.8% to the gross monthly salary, with a ceiling of 300,000 CFA francs",
+                 "(GMS * 70 % - GMS * 2,8 % - 41,667) * 10 %",
+                 "16 693 + (GMS - 310 000) * 70 % * 15 %",
+                 "29 188 + (GMS - 429 000) * 70 % * 25 %",
+                 "70 830 + (GMS - 667 000) * 70 % * 35 %"],
+      "params": {"exempt_up_to": 62000, "expenses_pct": "70", "cnps_pct": "2.8", "cnps_cap": 300000, "abatement_per_month": 41667,
+                 "bands": [{"to": 310000, "rate_pct": "10"},
+                           {"from": 310001, "to": 429000, "rate_pct": "15", "base": 16693},
+                           {"from": 429001, "to": 667000, "rate_pct": "25", "base": 29188},
+                           {"from": 667001, "rate_pct": "35", "base": 70830}]}
+    }
+  },
+  "notes": ["« 41,667 » uses a comma as thousands separator in a formula whose « 2,8 % » uses it as the decimal mark; the note's own band bases (16 693 at 310 000) confirm 41 667 F.",
+            "Encoded literally, including its seam: band 3 ends at 70 838 while band 4 starts from 70 830; and band 1 is negative just above 62 000."]
+}

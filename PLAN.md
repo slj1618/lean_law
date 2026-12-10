@@ -5,9 +5,14 @@ Draft, 10 December 2026. Builds on [DESIGN.md](DESIGN.md). Evidence:
 
 **Status (10 Dec 2026):**
 - **P0 done:** Lean 4.35.0 installed, vendored kernel builds.
-- **P1 mostly done:** every in-scope text located in both editions, all with the same figures; the CNPS decree is still missing.
-- **P3/P5 started:** 20 theorems in `LeanLaw/Cm/Payroll.lean` proved over every salary.
-- **New:** the DGI schedule's method identified (research note §7).
+- **P1 done:** every in-scope text located in both editions, all with the same figures, plus the CNPS decree (primary
+  text, French only).
+- **P4 done for payroll:** nine encodings with FR/EN quotes and page anchors (`encodings/cm/payroll/`), checked against
+  the PDFs; Lean generated from them; the build checks French = English and that the proofs use the encoded rules.
+- **D2 done:** the DGI schedule explained row by row (research note §7).
+- **D3 done:** the 16 dead zones are proved to be the only ones (`dead_iff`); elsewhere a raise never costs 10 F or
+  more (research note §12).
+- 132 theorems, standard axioms only (`tools/audit.py`).
 
 ## 1. In one paragraph
 
@@ -187,13 +192,14 @@ Done 10 Dec:
 
 1. ~~CNPS decree~~: **obtained** (cnps.cm; art. 3 = 4,2 % employee, art. 4 = 750 000 a month). Optional: the ISSA
    profile (issa.int, browser only), to see what its "2020 revision" refers to.
-2. **D3, complete:** add `Piecewise.lean`, then prove that the 16 dead zones are the only ones of 50 F or more, and that
-   every other dip is under 10 F (Crédit Foncier rounding).
+2. ~~D3, complete~~: **done** without a generic `Piecewise.lean`: `tools/gen_zones.py` generates the band lemmas and
+   the zone proofs (`LeanLaw/Cm/Zones.lean`). A reusable `Core/Piecewise.lean` waits until a second domain needs one.
 3. ~~D2, row by row~~: **done.** All 12 235 rows parsed by position. IRPP is within 0,54 F of the fitted method on
    every row; CRTV matches the ordinance; CCF ignores the round-down-to-the-thousand rule (+1 to 8 F). The "~57 F
    residual" was a text-extraction artifact.
-4. **Encodings with anchors (P4):** move each rule's constants into `encodings/cm/payroll/*.json`, with the FR and EN
-   quotes and page anchors. Generate the Lean definitions from them, so the "French = English" claim is checked by the
-   build rather than stated in a note.
-5. **Practitioner:** draw up a short brief (one page, FR/EN) to send to a candidate *expert-comptable* or *conseil
-   fiscal* once you pick one.
+4. ~~Encodings with anchors (P4)~~: **done** (research note §11). French and English agree on all eight provisions
+   printed in both.
+5. **Practitioner:** a one-page brief, FR/EN, is in `docs/practitioner-brief.md`. Send it to a candidate
+   *expert-comptable* or *conseil fiscal* once you pick one.
+6. **Publish:** create the public repository, after one last read of the findings. Decide whether the DGI hears first
+   (§8).

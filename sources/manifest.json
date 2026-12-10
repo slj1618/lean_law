@@ -1,0 +1,82 @@
+{
+  "note": "Official sources pinned by SHA-256. Fetch with: python -I tools/fetch.py sources/manifest.json sources/raw",
+  "sources": [
+    {
+      "id": "cgi-2026-fr",
+      "title": "Code Général des Impôts, édition officielle 2026 (version française)",
+      "publisher": "Direction Générale des Impôts (DGI), Cameroon",
+      "url": "https://www.impots.cm/sites/default/files/documents/CODE%20GENERAL%20DES%20IMPOTS%202026%20SITE%20DGI%20VERSION%20FRANCAISE.pdf",
+      "retrieved": "2026-12-10",
+      "sha256": "374c1d95ba2843dc0d8288cda11b681aed0ebee00bb1730aa9a7d345026025c5",
+      "pages": 906,
+      "text_layer": true,
+      "notes": "Same hash as the copy lexifina/lean-tax-models pins (CmGlobal/Y2026/Req39TsrTiers.lean)."
+    },
+    {
+      "id": "cgi-2026-en",
+      "title": "General Tax Code, 2026 Official Edition (English version)",
+      "publisher": "Direction Générale des Impôts (DGI), Cameroon",
+      "url": "https://www.impots.cm/sites/default/files/documents/CODE%20GENERAL%20DES%20IMPOTS%202026%20DGI%20VERSION%20ANGLAISE.pdf",
+      "retrieved": "2026-12-10",
+      "sha256": "1e483cb8c69f0e6a143b1dfc5cafe08f7669e35ee2c31b3216a195608967c183",
+      "pages": 618,
+      "text_layer": true
+    },
+    {
+      "id": "bareme-irpp-dssi",
+      "title": "Barème indicatif de liquidation de l'IRPP et autres retenues salariales hors TDL",
+      "publisher": "DGI (DSSI)",
+      "url": "https://www.impots.cm/sites/default/files/documents/BAREME%20IRPP_DSSI%20final.pdf",
+      "retrieved": "2026-12-10",
+      "sha256": "12849667a567e97b91db220a59599a913c430d9bdaec978d7e45a1e13001899b",
+      "pages": 70,
+      "text_layer": true,
+      "notes": "Undated in its text layer; the first page's left block extracts garbled."
+    },
+    {
+      "id": "bareme-tdl-dssi",
+      "title": "Barème de la taxe de développement local",
+      "publisher": "DGI (DSSI)",
+      "url": "https://www.impots.cm/sites/default/files/documents/BAREME%20TDL_DSSI%20final.pdf",
+      "retrieved": "2026-12-10",
+      "sha256": "86f20f63db144814f05628d0ffa314da18eedae5f77a5f5be77e15646801b710",
+      "pages": 29,
+      "text_layer": true
+    },
+    {
+      "id": "cnps-decret-2016-072",
+      "title": "Décret n° 2016/072 du 15 février 2016 fixant les taux des cotisations sociales et les plafonds des rémunérations (CNPS)",
+      "publisher": "CNPS (scan of a copy certified by the Présidence de la République, Service du fichier législatif et réglementaire)",
+      "url": "https://www.cnps.cm/images/imprimes1/decret%20fixant%20taux%20de%20cotisations%20sociales%20et%20plafonds%20des%20rmunrations.pdf",
+      "listed_on": "https://www.cnps.cm/fr/medias/textes-reglementaires1.html",
+      "retrieved": "2026-12-10",
+      "sha256": "1e88f488d96e163ded9e204c100c5bbce9e8d4917e6e72387ec6af52e0c90b61",
+      "pages": 5,
+      "text_layer": "OCR, noisy",
+      "notes": "art. 3: pension 8,4 %, « 4,2 % à la charge du travailleur »; art. 4: « plafond des rémunérations de sept cent cinquante mille (750.000) francs par mois, soit neuf millions (9.000.000) de francs par an »; art. 11: rates revisable every two years; art. 12 repeals Décret n° 90/198."
+    },
+    {
+      "id": "cnps-recueil",
+      "title": "Recueil actualisé des textes de base de la CNPS (bilingual; cover: May 2021 edition; listed as Nov. 2022)",
+      "publisher": "CNPS",
+      "url": "https://www.cnps.cm/images/imprimes1/recueiltextesbasecnps2021%201.pdf",
+      "listed_on": "https://www.cnps.cm/fr/medias/textes-reglementaires1.html",
+      "retrieved": "2026-12-10",
+      "sha256": "5ceaeec3a0129ec809dd54406ceb941ef0b092a8fceaa0df89b67e051894c2f3",
+      "pages": 490,
+      "text_layer": true,
+      "notes": "Reproduces Décret 2016/072 with the same art. 4 text; lists no later decree on contribution rates or ceilings."
+    }
+  ],
+  "located": {
+    "rav-89-004": "Ordonnance n° 89/004 art. 3 (5) as modified by LF 2003/017: cgi-2026-fr pdf p. 322 (art. 3 (5)); cgi-2026-en pdf p. 257 (Section 3 (4))",
+    "cfc-77-10": "Loi n° 77-10 arts. 4, 6 as amended by Loi n° 90/050: cgi-2026-fr pdf p. 324 (art. 6); cgi-2026-en pdf pp. 254-255",
+    "irpp": "CGI arts. 29, 34, 69, 71: cgi-2026-fr pdf pp. 59-60, 70; cgi-2026-en pdf pp. 44-45, 53",
+    "note-irpp": "Note explicative sur l'utilisation du barème de l'IRPP: cgi-2026-fr pdf pp. 904-905; cgi-2026-en pdf p. 618"
+  },
+  "wanted": [
+    "Any decree after 2016 on CNPS contribution rates or ceilings: ISSA's 2026 profile lists a 2020 revision; the CNPS's own texts page (checked 2026-12-10) still lists only Décret 2016/072",
+    "ISSA 2026 Cameroon country profile, https://www.issa.int/sites/default/files/documents/2026-02/1-%20Cameroun.pdf (refuses automated download: fetch in a browser)",
+    "Loi de finances 2027 (FR and EN), when promulgated"
+  ]
+}

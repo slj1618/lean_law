@@ -1,0 +1,11 @@
+name = "lean_law"
+defaultTargets = ["Logic", "LeanLaw"]
+
+# Vendored kernel of lexifina/lean-us-law (CC0), unchanged; see Logic/NOTICE.md.
+[[lean_lib]]
+name = "Logic"
+roots = ["Logic.Kernel"]
+
+# Our code.
+[[lean_lib]]
+name = "LeanLaw"

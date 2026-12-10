@@ -1,0 +1,4 @@
+sources/raw/
+sources/text/
+__pycache__/
+.lake/

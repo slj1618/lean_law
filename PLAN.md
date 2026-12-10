@@ -189,8 +189,9 @@ Done 10 Dec:
    profile (issa.int, browser only), to see what its "2020 revision" refers to.
 2. **D3, complete:** add `Piecewise.lean`, then prove that the 16 dead zones are the only ones of 50 F or more, and that
    every other dip is under 10 F (Crédit Foncier rounding).
-3. **D2, row by row:** check the parsed schedule rows against the fitted method in Lean (or the tool) and pin the
-   rounding convention behind the ~57 F residual.
+3. ~~D2, row by row~~: **done.** All 12 235 rows parsed by position. IRPP is within 0,54 F of the fitted method on
+   every row; CRTV matches the ordinance; CCF ignores the round-down-to-the-thousand rule (+1 to 8 F). The "~57 F
+   residual" was a text-extraction artifact.
 4. **Encodings with anchors (P4):** move each rule's constants into `encodings/cm/payroll/*.json`, with the FR and EN
    quotes and page anchors. Generate the Lean definitions from them, so the "French = English" claim is checked by the
    build rather than stated in a note.

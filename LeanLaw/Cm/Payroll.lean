@@ -39,8 +39,9 @@ def tax69 (x : Int) : Int :=
 def taxableStatute (s : Int) : Int :=
   12000 * s - min (3600 * s) 4800000000 - 504 * min s 750000 - 500000000
 
-/-- The method the DGI's published schedule follows (fitted in `research/`: every row above 750 000 within 123 F):
-30 % expenses with no cap, and a CNPS deduction of 4,2 % of the whole salary capped at 75 000 a month. -/
+/-- The method the DGI's published schedule follows: all 12 235 printed amounts are within 0,54 F of it
+(`tools/bareme_check.py`). 30 % expenses with no cap, and a CNPS deduction of 4,2 % of the whole salary capped at
+75 000 a month. -/
 def taxableSchedule (s : Int) : Int :=
   12000 * s - 3600 * s - min (504 * s) 900000000 - 500000000
 

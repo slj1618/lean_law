@@ -31,7 +31,8 @@ status, and [DESIGN.md](DESIGN.md) for the general design, built on the Logic ke
 | `Tests/` | `Axioms.lean` (no `sorry`, no `native_decide`), `Diff.lean` (values for the differential check) |
 | `sources/manifest.json` | official sources pinned by SHA-256 (the PDFs themselves are not redistributed) |
 | `research/` | dated findings, each with sources and page anchors |
-| `tools/` | `fetch.py` (download + verify sources), `payroll_ref.py` (exact Python mirror), `diff_check.py`, `bareme_fit.py`, `ctx.py` |
+| `data/` | the DGI schedule as CSV (`bareme-irpp-dssi.csv`, 12 235 rows, parsed by word position) |
+| `tools/` | `fetch.py` (download + verify sources), `payroll_ref.py` (exact Python mirror), `diff_check.py`, `bareme_parse.py` + `bareme_check.py` (schedule, row by row), `ctx.py` |
 
 ## Build and check
 
@@ -44,6 +45,7 @@ lake env lean Tests/Axioms.lean                              # every theorem: st
 python -I tools/diff_check.py                                # Lean definitions = Python reference
 python -I tools/fetch.py sources/manifest.json sources/raw   # download sources, verify hashes
 (cd Logic/Kernel && sha256sum -c ../KERNEL.sha256)           # vendored kernel unchanged
+python -I tools/bareme_check.py data/bareme-irpp-dssi.csv    # DGI schedule vs statute, every row
 ```
 
 ## Licence
